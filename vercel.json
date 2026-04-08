@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/html/welcome.html"
+    },
+    {
+      "source": "/home",
+      "destination": "/html/home.html"
+    },
+    {
+      "source": "/patients",
+      "destination": "/html/patients.html"
+    },
+    {
+      "source": "/register",
+      "destination": "/html/register.html"
+    },
+    {
+      "source": "/materials",
+      "destination": "/html/materials.html"
+    },
+    {
+      "source": "/note",
+      "destination": "/html/note.html"
+    },
+    {
+      "source": "/invoice",
+      "destination": "/html/invoice.html"
+    },
+    {
+      "source": "/card",
+      "destination": "/html/card.html"
+    },
+    {
+      "source": "/challan",
+      "destination": "/html/challan.html"
+    },
+    {
+      "source": "/exp",
+      "destination": "/html/exp.html"
+    },
+    {
+      "source": "/salary",
+      "destination": "/html/salary.html"
+    }
+  ]
+}
